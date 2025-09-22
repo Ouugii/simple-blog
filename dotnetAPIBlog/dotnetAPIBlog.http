@@ -1,0 +1,6 @@
+@dotnetAPIBlog_HostAddress = http://localhost:5062
+
+GET {{dotnetAPIBlog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

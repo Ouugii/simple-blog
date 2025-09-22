@@ -1,0 +1,26 @@
+# Node (React Vite)
+client/node_modules/
+client/dist/
+
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+*.vs/
+
+# Logs
+*.log
+
+# Env files
+**/.env
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+# Solution filter 
+*.slnx
